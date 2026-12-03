@@ -71,3 +71,6 @@ yarn-error.log
 
 # oh-my-claudecode
 .omc/
+
+# Generated PDF exports
+/output/pdf/
